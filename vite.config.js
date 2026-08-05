@@ -12,3 +12,4 @@ export default defineConfig({
   // Use a relative path so the browser looks for assets in the same folder as index.html
   base: './',
 })
+// Internal runtime track checkpoint: 2026-08-05 08:17:24
